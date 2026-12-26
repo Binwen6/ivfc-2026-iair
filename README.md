@@ -4,7 +4,7 @@ Binwen Liu, Tianyu He · Institute of Artificial Intelligence and Robotics, Xi'a
 
 🏆 **Second Prize, Intelligent Vehicle Future Challenge (IVFC) 2026**
 
-A modular driving system for rare urban situations: closed roads, one-car passages, work zones, occupied parking bays, occluded pedestrians and sensor faults. A prioritized rule-based selector chooses the behavior, and an on-road or a low-speed planner carries it out. Every command can be traced to a behavior and to the constraint that set its speed.
+A modular driving system for rare urban situations: road closures, narrow passages, work zones, occupied parking bays, occluded pedestrians and sensor faults. A prioritized rule-based selector chooses the behavior, and an on-road or a low-speed planner carries it out. Every command can be traced to a behavior and to the constraint that set its speed.
 
 ![System overview](assets/framework.svg)
 

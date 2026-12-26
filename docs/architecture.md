@@ -1,6 +1,6 @@
 # Architecture
 
-One call to `Agent.run_step` performs these steps:
+`Agent.run_step` performs these steps:
 
 1. Update the scene state from the sensor packets.
 2. Give control to the highest-priority behavior whose trigger holds.
@@ -38,7 +38,7 @@ Sensor-health monitoring is in `Agent._mrm_frozen_ages`. In the code, `mrm` stan
 |---|---|
 | `behaviors/fault_pullover.py` | Fault confirmation, bay choice, stop and recovery |
 | `behaviors/closure_detour.py` | Rerouting, retreat along the driven trail and rejoining |
-| `behaviors/narrow_passage.py`, `passage_escape.py`, `passage_exit.py`, `meeting.py`, `turnout.py` | Detection and resolution of one-car passages |
+| `behaviors/narrow_passage.py`, `passage_escape.py`, `passage_exit.py`, `meeting.py`, `turnout.py` | Detection and resolution of narrow-passage standoffs |
 | `behaviors/work_zone_entry.py`, `work_zone_motion.py` | Entry into a temporary lane |
 | `behaviors/parking.py`, `assigned_parking.py`, `parking_maneuver.py` | Bay search, entry and exit |
 | `behaviors/routing.py` | Name of the behavior in control, used for logging |
