@@ -5,9 +5,9 @@ Binwen Liu, Tianyu He · Institute of Artificial Intelligence and Robotics, Xi'a
 🏆 **Second Prize, Intelligent Vehicle Future Challenge (IVFC) 2026**
 
 <p align="center">
-  <a href="assets/demo.mp4"><img src="assets/demo.webp" width="100%" alt="Demo video of the driving system"></a>
+  <img src="assets/demo.webp" width="100%" alt="Demo video of the driving system">
   <br>
-  <a href="assets/demo.mp4">Watch the demo video with sound</a>
+  <a href="https://github.com/Binwen6/ivfc-2026-iair/raw/main/assets/demo.mp4">Download the demo video with sound (720p, 9 MB)</a>
 </p>
 
 A modular driving system for rare urban situations: road closures, narrow passages, work zones, occupied parking bays, occluded pedestrians and sensor faults. A prioritized rule-based selector chooses the behavior, and an on-road or a low-speed planner carries it out. Every command can be traced to a behavior and to the constraint that set its speed.
