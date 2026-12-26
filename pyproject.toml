@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "longtail-drive"
+version = "0.1.0"
+description = "Interpretable behavior planning for long-tail urban driving"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Binwen Liu" }, { name = "Tianyu He" }]
+dependencies = ["numpy>=1.26,<2", "scipy>=1.11", "opencv-python-headless>=4.9,<4.12", "onnxruntime>=1.17"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff", "matplotlib"]
+
+[tool.setuptools.packages.find]
+include = ["longtail_drive*"]
+
+[tool.setuptools.package-data]
+"longtail_drive.perception" = ["*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+
+[tool.ruff]
+line-length = 120
+lint.select = ["E9", "F"]
+lint.ignore = ["F841"]
