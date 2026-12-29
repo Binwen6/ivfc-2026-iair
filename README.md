@@ -2,6 +2,8 @@
 
 Binwen Liu, Tianyu He · Institute of Artificial Intelligence and Robotics, Xi'an Jiaotong University
 
+📄 This repository contains the code for the paper **[Interpretable Behavior Planning for Long-Tail Urban Driving](https://arxiv.org/abs/2612.42854)**, arXiv:2612.42854, DOI: [10.48550/arXiv.2612.42854](https://doi.org/10.48550/arXiv.2612.42854)
+
 🏆 **Second Prize, Intelligent Vehicle Future Challenge (IVFC) 2026**
 
 <p align="center">
@@ -102,10 +104,14 @@ Scenario labels S1 to S10 in code comments refer to the table above.
 
 ```bibtex
 @misc{liu2026longtail,
-  title  = {Interpretable Behavior Planning for Long-Tail Urban Driving},
-  author = {Liu, Binwen and He, Tianyu},
-  year   = {2026},
-  url    = {https://github.com/Binwen6/ivfc-2026-iair}
+  title         = {Interpretable Behavior Planning for Long-Tail Urban Driving},
+  author        = {Liu, Binwen and He, Tianyu},
+  year          = {2026},
+  eprint        = {2612.42854},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.RO},
+  doi           = {10.48550/arXiv.2612.42854},
+  url           = {https://arxiv.org/abs/2612.42854}
 }
 ```
 
